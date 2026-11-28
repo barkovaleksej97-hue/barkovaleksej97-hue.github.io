@@ -117,6 +117,7 @@
         </a>
         <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-300">
           <a href="#about" class="hover:text-amberAccent transition-colors">Обо мне</a>
+          <a href="#albums" class="hover:text-amberAccent transition-colors">Фотоальбомы</a>
           <a href="#creative" class="hover:text-amberAccent transition-colors">Творчество</a>
           <a href="#services" class="hover:text-amberAccent transition-colors">Прайс и калькулятор</a>
           <a href="#contacts" class="hover:text-amberAccent transition-colors">Контакты</a>
@@ -142,6 +143,7 @@
     <div id="mobileMenu" class="hidden md:hidden bg-card/95 backdrop-blur-lg border-b border-white/10">
       <div class="px-3 pt-3 pb-5 space-y-2">
         <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/5 hover:text-amberAccent transition-colors">Обо мне</a>
+        <a href="#albums" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/5 hover:text-amberAccent transition-colors">Фотоальбомы</a>
         <a href="#creative" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/5 hover:text-amberAccent transition-colors">Творчество и YouTube</a>
         <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/5 hover:text-amberAccent transition-colors">Прайс 2026 и калькулятор</a>
         <a href="#contacts" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/5 hover:text-amberAccent transition-colors">Контакты</a>
@@ -273,40 +275,11 @@
       </div>
     </section>
 
-    <section id="creative" class="py-16 sm:py-24 border-t border-white/5 bg-gradient-to-b from-graphite via-[#11141a] to-graphite">
+    <!-- Семейные фотоальбомы (перед блоком «Творчество и YouTube») -->
+    <section id="albums" class="py-12 sm:py-16 border-t border-white/5">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="reveal text-center max-w-2xl mx-auto mb-8">
-          <span class="text-redAccent font-semibold text-xs sm:text-sm uppercase tracking-widest">Песни, сказки и видео</span>
-          <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Творчество и YouTube</h2>
-          <p class="text-gray-400 mt-3 text-sm sm:text-base">
-            Выбирай жанр, ищи по названию и включай — от душевной гитары до ироничного панк-рока.
-          </p>
-        </div>
-        <!-- Поиск по видео -->
-        <div class="reveal max-w-md mx-auto mb-6">
-          <div class="relative">
-            <svg class="w-5 h-5 text-gray-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
-            </svg>
-            <input id="videoSearchInput" type="search" placeholder="Поиск клипа или песни..." class="w-full pl-11 pr-10 py-3 rounded-2xl glass-card border border-white/10 text-white placeholder-gray-500 text-sm focus:outline-none focus:border-amberAccent transition-colors">
-            <button id="clearSearchBtn" type="button" aria-label="Очистить поиск" class="hidden absolute right-3 top-1/2 -translate-y-1/2 p-1 rounded-lg text-gray-400 hover:text-white transition-colors">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-              </svg>
-            </button>
-          </div>
-        </div>
-        <!-- Фильтры категорий -->
-        <div id="genreFilters" class="reveal flex flex-wrap items-center justify-center gap-2.5 mb-8">
-        </div>
-        <!-- Счётчик результатов -->
-        <div id="videoCount" class="text-center text-xs text-gray-500 mb-6 hidden"></div>
-        <!-- Сетка видео -->
-        <div id="videoGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        </div>
-
         <!-- Защищённая папка 1: Фотоальбом сына (файлы хранятся в папке 1/ на GitHub) -->
-        <div id="sonPhotoFolderSection" class="reveal mt-12 glass-card rounded-3xl p-6 sm:p-8 border border-amberAccent/30 shadow-xl">
+        <div id="sonPhotoFolderSection" class="reveal glass-card rounded-3xl p-6 sm:p-8 border border-amberAccent/30 shadow-xl">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div class="flex items-start sm:items-center gap-4">
               <div class="w-14 h-14 rounded-2xl bg-amberAccent/15 border border-amberAccent/35 flex items-center justify-center text-amberAccent shrink-0">
@@ -447,6 +420,40 @@
           <div id="daughterPhotoGallery" class="hidden mt-6 pt-6 border-t border-white/10">
             <div id="daughterPhotoGrid" class="album-reveal grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="creative" class="py-16 sm:py-24 border-t border-white/5 bg-gradient-to-b from-graphite via-[#11141a] to-graphite">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal text-center max-w-2xl mx-auto mb-8">
+          <span class="text-redAccent font-semibold text-xs sm:text-sm uppercase tracking-widest">Песни, сказки и видео</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Творчество и YouTube</h2>
+          <p class="text-gray-400 mt-3 text-sm sm:text-base">
+            Выбирай жанр, ищи по названию и включай — от душевной гитары до ироничного панк-рока.
+          </p>
+        </div>
+        <!-- Поиск по видео -->
+        <div class="reveal max-w-md mx-auto mb-6">
+          <div class="relative">
+            <svg class="w-5 h-5 text-gray-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+            <input id="videoSearchInput" type="search" placeholder="Поиск клипа или песни..." class="w-full pl-11 pr-10 py-3 rounded-2xl glass-card border border-white/10 text-white placeholder-gray-500 text-sm focus:outline-none focus:border-amberAccent transition-colors">
+            <button id="clearSearchBtn" type="button" aria-label="Очистить поиск" class="hidden absolute right-3 top-1/2 -translate-y-1/2 p-1 rounded-lg text-gray-400 hover:text-white transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <!-- Фильтры категорий -->
+        <div id="genreFilters" class="reveal flex flex-wrap items-center justify-center gap-2.5 mb-8">
+        </div>
+        <!-- Счётчик результатов -->
+        <div id="videoCount" class="text-center text-xs text-gray-500 mb-6 hidden"></div>
+        <!-- Сетка видео -->
+        <div id="videoGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         </div>
 
         <div class="reveal text-center mt-12">
